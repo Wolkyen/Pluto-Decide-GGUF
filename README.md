@@ -4,7 +4,7 @@
 
 > **Download GGUFs:** All 6 under-2 GB GGUFs (`Q8_0`, `NVFP4`, `Q4_K_M`, `Q4_0`, `IQ3_M`, `IQ3_XS`) are attached to the **[GitHub Releases](https://github.com/Wolkyen/Pluto-Decide-GGUF/releases)** of this repository. Full `BF16` / `F16` (3.47 GB each) are hosted on [Hugging Face](https://huggingface.co/Wolkyen/Pluto-Decide-GGUF).
 
-**Pluto Decide** is a fast, low-setup decision and classification model developed by **[Wolkyen](https://wolkyen.grok.me)** (`https://wolkyen.grok.me`), built on [`LiquidAI/LFM3-1.7B`](https://huggingface.co/LiquidAI/LFM3-1.7B). It implements a `pplx-decider`-compatible protocol supporting **2 to 5 choices** (`choice`, `noul`, and `score` tasks) via single-pass answer-code logit readout (`A`–`E`) as well as deterministic single-token generation.
+**Pluto Decide** is a fast, low-setup decision and classification model developed by **[Wolkyen](https://wolkyen.com)** (`https://wolkyen.com`), built on [`LiquidAI/LFM3-1.7B`](https://huggingface.co/LiquidAI/LFM3-1.7B). It implements a `pplx-decider`-compatible protocol supporting **2 to 5 choices** (`choice`, `noul`, and `score` tasks) via single-pass answer-code logit readout (`A`–`E`) as well as deterministic single-token generation.
 
 > **Repository Note:** This repository (`Wolkyen/Pluto-Decide-GGUF`) hosts the **8 main (non-Flash) GGUFs** (`BF16`, `F16`, `Q8_0`, `Q4_K_M`, `Q4_0`, `IQ3_M`, `IQ3_XS`, `NVFP4`). For the base **BF16 Safetensors** weights, see [`Wolkyen/Pluto-Decide`](https://huggingface.co/Wolkyen/Pluto-Decide); for the ultra-compact **Flash** line (`Pluto-Decide-Flash_*`), see [`Wolkyen/Pluto-Decide-Flash-GGUF`](https://huggingface.co/Wolkyen/Pluto-Decide-Flash-GGUF). All **11 GGUFs + BF16 Safetensors** from this release are documented in the benchmark and specification tables below.
 
@@ -164,4 +164,4 @@ Because `llama.cpp` applies `temperature` before softmax and equal `logit_bias` 
 
 - **License:** Distributed under the **LFM Open License v1.0** — see [`LICENSE`](LICENSE).
 - **Base Model:** [`LiquidAI/LFM3-1.7B`](https://huggingface.co/LiquidAI/LFM3-1.7B) by Liquid AI, Inc.
-- **Author:** **[Wolkyen](https://wolkyen.grok.me)** (`https://wolkyen.grok.me`).
+- **Author:** **[Wolkyen](https://wolkyen.com)** (`https://wolkyen.com`).
